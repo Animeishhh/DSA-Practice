@@ -43,8 +43,13 @@ Array/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Animeishhh/DSA-Practice/tree/main/0319-bulb-switcher/) | Medium |
+| [0367-valid-perfect-square](https://github.com/Animeishhh/DSA-Practice/tree/main/0367-valid-perfect-square/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Animeishhh/DSA-Practice/tree/main/0319-bulb-switcher/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0367-valid-perfect-square](https://github.com/Animeishhh/DSA-Practice/tree/main/0367-valid-perfect-square/) | Easy |
 <!---LeetCode Topics End-->
